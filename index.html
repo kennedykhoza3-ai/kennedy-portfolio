@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kennedy Khoza | Software Developer Portfolio</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #222;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 18px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 14px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        #home {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #111827, #1f2937);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-content h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h2 {
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 25px;
+            color: #d1d5db;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 14px 26px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .hero-button:hover {
+            background-color: #1d4ed8;
+        }
+
+        section {
+            padding: 70px 20px;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 35px;
+        }
+
+        #about {
+            background-color: white;
+        }
+
+        .about-text {
+            max-width: 850px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        #skills {
+            background-color: #f5f7fa;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .skill {
+            background-color: #111827;
+            color: white;
+            padding: 14px 24px;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+
+        #projects {
+            background-color: white;
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .project-card {
+            background-color: #f9fafb;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            font-size: 22px;
+            color: #111827;
+        }
+
+        .project-card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .project-card strong {
+            color: #2563eb;
+        }
+
+        #contact {
+            background-color: #f5f7fa;
+            text-align: center;
+        }
+
+        #contact p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background-color: #111827;
+            color: white;
+            text-decoration: none;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .contact-button:hover {
+            background-color: #2563eb;
+        }
+
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 22px 20px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 700px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 15px;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .hero-content h2 {
+                font-size: 20px;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+            }
+
+            section h2 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+
+        <div class="hero-content">
+
+            <h1>Kennedy Khoza</h1>
+
+            <h2>Aspiring Software Developer | Technology Enthusiast</h2>
+
+            <p>
+                Building my career in software development through continuous
+                learning, practical projects, problem-solving and modern
+                development technologies.
+            </p>
+
+            <a class="hero-button" href="#projects">
+                View My Projects
+            </a>
+
+            <a class="hero-button" href="#contact">
+                Contact Me
+            </a>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-text">
+
+            <p>
+                I am an aspiring software developer with a strong passion for
+                technology and continuous learning. I am developing my skills in
+                software development, programming, problem-solving, and modern
+                development tools.
+            </p>
+
+            <p>
+                My goal is to grow as a technology professional, contribute to
+                meaningful projects and build innovative solutions that solve
+                real-world problems. I am particularly interested in opportunities
+                where I can continue learning while gaining practical industry
+                experience.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">Java</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Git</div>
+            <div class="skill">GitHub</div>
+            <div class="skill">VS Code</div>
+            <div class="skill">Gradle</div>
+            <div class="skill">Node.js</div>
+
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>Java Task Manager</h3>
+
+                <p>
+                    Worked with an existing Java task management application
+                    to understand its domain model, task priorities, statuses,
+                    storage system and command-line functionality.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong> Java, Gradle
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Java Student Application</h3>
+
+                <p>
+                    Built a Java application using a Student class with
+                    properties, a constructor and methods to create and
+                    display student information.
+                </p>
+
+                <p>
+                    <strong>Technology:</strong> Java
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Merge Sort Debugging</h3>
+
+                <p>
+                    Debugged a JavaScript merge sort implementation,
+                    corrected errors in the merge logic and successfully
+                    passed the automated tests.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong> JavaScript, Node.js
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            I am open to entry-level software development opportunities,
+            internships, graduate programmes, learnerships and other
+            opportunities in technology.
+        </p>
+
+        <div class="contact-links">
+
+            <a class="contact-button"
+               href="mailto:kennedykhoza3@gmail.com">
+                Email Me
+            </a>
+
+            <a class="contact-button"
+               href="https://github.com/kennedykhoza3-ai"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a class="contact-button"
+               href="https://www.linkedin.com/in/kennedy-khoza-1331b1371/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a class="contact-button"
+               href="Kennedy-Khoza-CV.pdf"
+               download>
+                Download CV
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Kennedy Khoza | Software Developer Portfolio
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
